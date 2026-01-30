@@ -246,20 +246,13 @@ Em sistemas Orientados a Objetos (OO), alguns problemas aparecem de forma recorr
 
 - Dificuldade em manter flexibilidade
 
-Sistemas que não conseguem se adaptar a novos requisitos sem grandes refatorações.
+   - Sistemas que não conseguem se adaptar a novos requisitos sem grandes refatorações.
 
-Exemplo: adicionar um novo tipo de pagamento em um e-commerce exige alterar várias classes.
+   - Exemplo: adicionar um novo tipo de pagamento em um e-commerce exige alterar várias classes.
 
-Gerenciamento de estados e comportamentos
+- Gerenciamento de estados e comportamentos
 
-Objetos que mudam de comportamento dependendo de seu estado interno.
+   - Objetos que mudam de comportamento dependendo de seu estado interno.
 
-Exemplo: uma máquina de vendas que precisa reagir de forma diferente quando está cheia ou vazia.
-
-
-
-
-
-
-
+   - Exemplo: uma máquina de vendas que precisa reagir de forma diferente quando está cheia ou vazia.
 
