@@ -226,6 +226,18 @@ Em sistemas Orientados a Objetos (OO), alguns problemas aparecem de forma recorr
 
    - Exemplo: classes que herdam múltiplos comportamentos desnecessários.
 
+- Acoplamento forte entre classes
+
+   - Alterar uma classe exige mudanças em várias outras.
+
+   - Exemplo: um sistema de relatórios que depende diretamente de uma implementação específica de exportação.
+
+- Comunicação complexa entre objetos
+
+   - Objetos precisam interagir, mas sem criar dependências diretas.
+
+   - Exemplo: múltiplos módulos que precisam ser notificados quando o estado de outro muda.
+
 
 
 
