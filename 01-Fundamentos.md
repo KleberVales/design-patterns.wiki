@@ -72,6 +72,71 @@ Overengineering acontece quando desenvolvedores aplicam soluções excessivament
 
 # Composition over Inheritance
 
+Composition over Inheritance (Composição sobre Herança) é um princípio de design de software que recomenda priorizar a composição de objetos em vez de depender fortemente da herança de classes.
+Em outras palavras: em vez de criar hierarquias complexas de classes, você constrói objetos combinando comportamentos de outros objetos.
+
+### Por que usar
+
+- **Flexibilidade:** composição permite trocar ou adicionar funcionalidades sem alterar toda a hierarquia.
+
+- **Baixo acoplamento:** evita dependência rígida entre classes.
+
+- **Reuso de código:** comportamentos podem ser reutilizados em diferentes contextos sem duplicação.
+
+- **Escalabilidade:** facilita evoluir o sistema sem quebrar estruturas existentes.
+
+- **Evita problemas da herança:** como hierarquias profundas, classes infladas e dificuldade de manutenção.
+
+### Exemplos práticos
+
+**Herança tradicional:**
+
+```java
+class Animal {
+    void mover() { ... }
+}
+
+class Cachorro extends Animal {
+    void latir() { ... }
+}
+```
+
+**Composição:**
+
+```java
+class Movimento {
+    void mover() { ... }
+}
+
+class Cachorro {
+    private Movimento movimento = new Movimento();
+    void latir() { ... }
+    void mover() { movimento.mover(); }
+}
+```
+
+
 # Programar para interfaces, não implementações
+
+Esse princípio de design orientado a objetos recomenda que o código seja escrito dependendo de abstrações (interfaces) em vez de classes concretas.
+Em termos simples: você deve projetar o sistema para trabalhar com contratos (o que uma classe deve fazer), e não com detalhes específicos de como ela faz.
+
+### Por que usar
+
+**Flexibilidade:** facilita trocar implementações sem alterar o restante do código.
+
+**Desacoplamento:** reduz dependência direta entre módulos.
+
+**Testabilidade:** permite usar mocks ou stubs em testes unitários.
+
+**Extensibilidade:** novas funcionalidades podem ser adicionadas sem modificar código existente.
+
+**Manutenção:** torna o sistema mais robusto a mudanças futuras.
+
+
+
+
+
+
 
 
