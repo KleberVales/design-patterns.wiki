@@ -192,4 +192,20 @@ Esse livro é considerado um marco na engenharia de software, pois consolidou e 
 
 - **Influência duradoura:** inspirou frameworks, bibliotecas e boas práticas que ainda são aplicadas em sistemas modernos.
 
+### Importância histórica
+
+- Antes do GoF, muitos padrões eram usados de forma isolada e sem nomenclatura padronizada.
+
+- O livro trouxe formalização e documentação, permitindo que equipes compartilhassem conhecimento de forma estruturada.
+
+- Tornou-se referência em cursos de ciência da computação e em práticas de desenvolvimento profissional.
+
+### Críticas e limitações
+
+- Alguns padrões podem ser considerados complexos demais para problemas simples.
+
+- O uso indiscriminado pode levar ao overengineering.
+
+- O livro é focado em linguagens orientadas a objetos clássicas (como C++ e Smalltalk), o que pode limitar a aplicabilidade direta em paradigmas modernos (funcional, reativo, etc.).
+
 # Problemas recorrentes em sistemas OO
