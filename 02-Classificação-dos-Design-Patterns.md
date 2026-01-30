@@ -244,6 +244,18 @@ Em sistemas Orientados a Objetos (OO), alguns problemas aparecem de forma recorr
 
    - Exemplo: lógica de validação repetida em várias classes.
 
+- Dificuldade em manter flexibilidade
+
+Sistemas que não conseguem se adaptar a novos requisitos sem grandes refatorações.
+
+Exemplo: adicionar um novo tipo de pagamento em um e-commerce exige alterar várias classes.
+
+Gerenciamento de estados e comportamentos
+
+Objetos que mudam de comportamento dependendo de seu estado interno.
+
+Exemplo: uma máquina de vendas que precisa reagir de forma diferente quando está cheia ou vazia.
+
 
 
 
