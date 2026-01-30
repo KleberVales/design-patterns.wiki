@@ -220,6 +220,12 @@ Em sistemas Orientados a Objetos (OO), alguns problemas aparecem de forma recorr
 
    - Exemplo: construir um objeto Carro que precisa de motor, rodas, transmissão, etc.
 
+- Excesso de herança
+
+   - Hierarquias profundas e rígidas que dificultam manutenção e evolução.
+
+   - Exemplo: classes que herdam múltiplos comportamentos desnecessários.
+
 
 
 
