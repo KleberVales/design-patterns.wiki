@@ -20,9 +20,58 @@ Design Patterns são como “receitas” para problemas de design de software. E
 
 **Documentação e comunicação:** facilita explicar soluções complexas de forma simples (“isso aqui é um Observer”).
 
+### Quando NÃO usar
+
+**Problemas simples:** aplicar um padrão em algo trivial pode complicar desnecessariamente.
+
+**Overengineering:** usar padrões só para “mostrar conhecimento” sem necessidade real.
+
+**Baixa complexidade:** em projetos pequenos ou scripts pontuais, padrões podem ser exagero.
+
+**Falta de entendimento:** aplicar sem compreender o propósito pode gerar código confuso.
+
+**Substituir lógica clara:** se uma solução direta é mais legível, não há motivo para usar um padrão.
+
+**Uso forçado:** não é porque existe um padrão que ele precisa ser aplicado em todo projeto.
 
 
-Vantagens e desvantagens
-Overengineering
-Composition over Inheritance
-Programar para interfaces, não implementações
+# Vantagens e desvantagens
+
+### ✅ Vantagens
+
+**Reutilização de soluções:** oferecem modelos prontos para problemas comuns, evitando reinventar a roda.
+
+**Melhor comunicação:** criam uma linguagem universal entre desenvolvedores (“isso é um Observer”).
+
+**Manutenção facilitada:** tornam o código mais organizado e fácil de evoluir.
+
+**Flexibilidade e extensibilidade:** permitem trocar algoritmos ou componentes sem alterar toda a estrutura (Strategy, Factory).
+
+**Boas práticas embutidas:** incentivam princípios como baixo acoplamento, alta coesão e SOLID.
+
+**Documentação implícita:** ao usar um padrão conhecido, o código já carrega parte da explicação de como funciona.
+
+### ❌ Desvantagens
+
+**Complexidade desnecessária:** em projetos pequenos, podem complicar mais do que ajudar.
+
+**Curva de aprendizado:** exige conhecimento prévio para aplicar corretamente.
+
+**Risco de uso indevido:** aplicar padrões sem necessidade pode gerar overengineering.
+
+**Código menos direto:** às vezes uma solução simples seria mais clara do que seguir um padrão.
+
+**Dependência de abstrações:** muitos padrões criam camadas extras que podem impactar desempenho.
+
+**Falsa sensação de “obrigatoriedade”:** alguns desenvolvedores acham que sempre precisam usar padrões, mesmo sem contexto.
+
+# Overengineering
+
+Overengineering acontece quando desenvolvedores aplicam soluções excessivamente complexas para problemas simples. No contexto de Design Patterns, significa usar padrões apenas por “status” ou hábito, sem necessidade real, tornando o sistema mais complicado do que deveria.
+
+
+# Composition over Inheritance
+
+# Programar para interfaces, não implementações
+
+
