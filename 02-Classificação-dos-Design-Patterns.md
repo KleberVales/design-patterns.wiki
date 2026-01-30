@@ -256,3 +256,11 @@ Em sistemas Orientados a Objetos (OO), alguns problemas aparecem de forma recorr
 
    - Exemplo: uma máquina de vendas que precisa reagir de forma diferente quando está cheia ou vazia.
 
+### Como os Design Patterns ajudam
+
+- **Criacionais** → resolvem problemas de instanciação (ex.: Builder, Factory).
+
+- **Estruturais** → resolvem problemas de composição e organização (ex.: Adapter, Composite).
+
+- **Comportamentais** → resolvem problemas de interação e responsabilidade (ex.: Observer, Strategy).
+
