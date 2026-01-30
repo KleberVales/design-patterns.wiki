@@ -209,3 +209,21 @@ Esse livro é considerado um marco na engenharia de software, pois consolidou e 
 - O livro é focado em linguagens orientadas a objetos clássicas (como C++ e Smalltalk), o que pode limitar a aplicabilidade direta em paradigmas modernos (funcional, reativo, etc.).
 
 # Problemas recorrentes em sistemas OO
+
+Em sistemas Orientados a Objetos (OO), alguns problemas aparecem de forma recorrente devido à forma como classes, objetos e suas interações são estruturados. Esses desafios motivaram a criação dos Design Patterns, que oferecem soluções padronizadas para lidar com tais situações.
+
+### Principais problemas recorrentes
+
+- Criação de objetos complexos
+
+   - Dificuldade em instanciar objetos com muitas dependências ou configurações.
+
+   - Exemplo: construir um objeto Carro que precisa de motor, rodas, transmissão, etc.
+
+
+
+
+
+
+
+
