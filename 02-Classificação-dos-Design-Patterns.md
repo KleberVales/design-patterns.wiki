@@ -103,6 +103,93 @@ Proxy | Controla o acesso a um objeto, podendo adicionar lógica extra. | Cache 
 
 # Padrões Comportamentais
 
+Os Padrões Comportamentais focam na interação e comunicação entre objetos.
+Eles definem como responsabilidades são distribuídas e como os objetos colaboram para realizar tarefas, garantindo que o sistema seja flexível, desacoplado e fácil de evoluir.
+
+### Por que usar
+
+- **Organização da lógica de negócios:** distribuem responsabilidades de forma clara.
+
+- **Desacoplamento:** reduzem dependências diretas entre classes.
+
+- **Flexibilidade:** permitem alterar o comportamento do sistema sem modificar sua estrutura.
+
+- **Reuso:** facilitam reaproveitar algoritmos e fluxos de comunicação.
+
+### Principais padrões comportamentais
+
+Padrão | Objetivo | Exemplo de uso
+-- | -- | --
+Observer | Permite que objetos sejam notificados automaticamente quando outro muda de estado. | Sistema de eventos, notificações em tempo real.
+Strategy | Define uma família de algoritmos e permite alternar entre eles dinamicamente. | Diferentes formas de calcular frete ou aplicar descontos.
+Command | Encapsula uma solicitação como objeto, permitindo desfazer/refazer operações. | Editor de texto com funcionalidade de undo/redo.
+State | Permite que um objeto altere seu comportamento quando seu estado interno muda. | Máquina de vendas que muda de comportamento conforme o estoque.
+Mediator | Centraliza a comunicação entre objetos, evitando dependências diretas. | Sistema de chat onde o servidor gerencia mensagens entre usuários.
+Iterator | Fornece uma maneira de acessar elementos de uma coleção sem expor sua estrutura interna. | Percorrer listas, árvores ou coleções complexas.
+Template Method | Define o esqueleto de um algoritmo, permitindo que subclasses personalizem etapas específicas. | Processamento de relatórios com etapas fixas e variáveis.
+Chain of Responsibility | Permite que múltiplos objetos processem uma solicitação em cadeia até que um a trate. | Sistema de validação de requisições ou filtros em pipelines.
+Visitor | Permite adicionar operações a objetos sem modificar suas classes. | Ferramentas de análise de código ou compiladores.
+Interpreter | Define gramática e interpreta expressões específicas. | Avaliação de expressões matemáticas ou linguagens de domínio específico.
+Memento | Captura e restaura o estado interno de um objeto sem violar encapsulamento. | Salvamento de progresso em jogos ou versões de documentos.
+
+### Vantagens
+
+- Promovem baixo acoplamento entre objetos.
+
+- Facilitam extensão e manutenção do sistema.
+
+- Permitem reuso de lógica em diferentes contextos.
+
+- Tornam o sistema mais flexível e adaptável.
+
+### Desvantagens
+
+- Podem adicionar complexidade extra em sistemas simples.
+
+- Exigem planejamento inicial para aplicar corretamente.
+
+- Alguns padrões (como Observer) podem gerar muitos objetos e notificações, dificultando o controle.
+
+### Exemplos práticos
+
+- **Observer:** notificações push em aplicativos de mensagens.
+
+- **Strategy:** escolher entre diferentes algoritmos de ordenação dependendo do tamanho da lista.
+
+- **Command:** implementar botões de undo e redo em editores gráficos.
+
+- **State:** controlar o comportamento de um semáforo (verde, amarelo, vermelho).
+
 # GoF (Gang of Four)
+
+O termo GoF (Gang of Four) refere-se aos quatro autores do livro clássico Design Patterns: Elements of Reusable Object-Oriented Software publicado em 1994.
+
+Os autores são:
+
+- Erich Gamma
+
+- Richard Helm
+
+- Ralph Johnson
+
+- John Vlissides
+
+Esse livro é considerado um marco na engenharia de software, pois consolidou e popularizou o uso dos 23 padrões de projeto que até hoje servem como referência para desenvolvedores.
+
+### Contribuições principais
+
+- **Catalogação de padrões:** reuniu soluções recorrentes em programação orientada a objetos.
+
+- **Classificação em três grupos:**
+
+    - **Criacionais** → tratam da criação de objetos.
+
+    - **Estruturais** → tratam da composição de classes e objetos.
+
+    - **Comportamentais** → tratam da interação e comunicação entre objetos.
+
+- **Linguagem comum:** estabeleceu termos universais para que desenvolvedores pudessem se comunicar de forma clara.
+
+- **Influência duradoura:** inspirou frameworks, bibliotecas e boas práticas que ainda são aplicadas em sistemas modernos.
 
 # Problemas recorrentes em sistemas OO
