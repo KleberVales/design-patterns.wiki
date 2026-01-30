@@ -238,6 +238,12 @@ Em sistemas Orientados a Objetos (OO), alguns problemas aparecem de forma recorr
 
    - Exemplo: múltiplos módulos que precisam ser notificados quando o estado de outro muda.
 
+- Reuso limitado de código
+
+   - Funcionalidades duplicadas em diferentes partes do sistema.
+
+   - Exemplo: lógica de validação repetida em várias classes.
+
 
 
 
