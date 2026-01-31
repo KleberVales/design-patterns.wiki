@@ -180,6 +180,172 @@ Aqui, o objeto NotificadorEmail é decorado com SMS e Slack, adicionando funcion
 
 # Facade
 
+O Facade é um padrão de projeto estrutural que fornece uma interface simplificada e unificada para um conjunto de classes ou subsistemas complexos. Em vez de o cliente interagir diretamente com múltiplas classes e métodos, ele acessa tudo por meio de uma fachada que centraliza e organiza as chamadas.
+
+
+### Características principais
+
+- Cria uma camada de abstração sobre sistemas complexos.
+
+- Simplifica o uso de bibliotecas ou subsistemas.
+
+- Reduz o acoplamento entre cliente e componentes internos.
+
+- Não impede o acesso direto às classes internas, apenas oferece uma alternativa mais simples.
+
+### Exemplo prático (Java)
+```java
+// Subsistema complexo
+class SistemaPagamento {
+    void processarPagamento() { System.out.println("Processando pagamento..."); }
+}
+
+class SistemaEstoque {
+    void atualizarEstoque() { System.out.println("Atualizando estoque..."); }
+}
+
+class SistemaEntrega {
+    void agendarEntrega() { System.out.println("Agendando entrega..."); }
+}
+
+// Facade
+class LojaFacade {
+    private SistemaPagamento pagamento = new SistemaPagamento();
+    private SistemaEstoque estoque = new SistemaEstoque();
+    private SistemaEntrega entrega = new SistemaEntrega();
+
+    public void comprarProduto() {
+        pagamento.processarPagamento();
+        estoque.atualizarEstoque();
+        entrega.agendarEntrega();
+        System.out.println("Compra realizada com sucesso!");
+    }
+}
+
+// Uso
+public class Main {
+    public static void main(String[] args) {
+        LojaFacade loja = new LojaFacade();
+        loja.comprarProduto();
+    }
+}
+```
+Aqui, o cliente interage apenas com LojaFacade, sem precisar conhecer os detalhes dos sistemas internos.
+
+### Quando usar
+
+Quando o sistema possui muitos subsistemas complexos.
+
+Quando você deseja fornecer uma API simplificada para o cliente.
+
+Quando quer reduzir o acoplamento entre cliente e classes internas.
+
+Em integrações com bibliotecas externas que possuem muitas classes e métodos.
+
+### Vantagens
+
+Simplifica o uso de sistemas complexos.
+
+Reduz dependências diretas entre cliente e subsistemas.
+
+Promove organização e clareza no código.
+
+Facilita manutenção e evolução do sistema.
+
+### Desvantagens
+
+Pode esconder funcionalidades importantes se a fachada for muito restritiva.
+
+Adiciona uma camada extra que pode ser desnecessária em sistemas pequenos.
+
+Se mal projetado, pode virar um ponto único de falha.
+
+
 # Composite
 
-# Proxy
+O Composite é um padrão de projeto estrutural que permite tratar objetos individuais e composições de objetos de forma uniforme. Ele organiza objetos em uma estrutura hierárquica em árvore, onde tanto elementos simples quanto compostos podem ser manipulados da mesma maneira.
+
+### Características principais
+
+Estrutura em árvore (componentes e subcomponentes).
+
+Permite que clientes tratem objetos simples e compostos de forma igual.
+
+Facilita a recursividade em operações sobre coleções de objetos.
+
+Promove transparência: o cliente não precisa saber se está lidando com um objeto simples ou composto.
+
+### Exemplo prático (Java)
+```java
+// Componente base
+interface Arquivo {
+    void mostrar();
+}
+
+// Folha
+class ArquivoTexto implements Arquivo {
+    private String nome;
+    public ArquivoTexto(String nome) { this.nome = nome; }
+    public void mostrar() { System.out.println("Arquivo de texto: " + nome); }
+}
+
+// Composto
+class Pasta implements Arquivo {
+    private String nome;
+    private List<Arquivo> arquivos = new ArrayList<>();
+
+    public Pasta(String nome) { this.nome = nome; }
+
+    public void adicionar(Arquivo arquivo) { arquivos.add(arquivo); }
+
+    public void mostrar() {
+        System.out.println("Pasta: " + nome);
+        for (Arquivo arquivo : arquivos) {
+            arquivo.mostrar();
+        }
+    }
+}
+
+// Uso
+public class Main {
+    public static void main(String[] args) {
+        ArquivoTexto doc1 = new ArquivoTexto("relatorio.txt");
+        ArquivoTexto doc2 = new ArquivoTexto("dados.csv");
+
+        Pasta pasta = new Pasta("Documentos");
+        pasta.adicionar(doc1);
+        pasta.adicionar(doc2);
+
+        pasta.mostrar();
+    }
+}
+```
+
+Aqui, tanto ArquivoTexto (folha) quanto Pasta (composto) implementam a mesma interface Arquivo, permitindo tratamento uniforme.
+
+### Quando usar
+
+Quando objetos precisam ser organizados em estruturas hierárquicas.
+
+Quando clientes devem manipular objetos simples e compostos da mesma forma.
+
+Em sistemas que lidam com coleções recursivas (menus, arquivos, gráficos).
+
+### Vantagens
+
+Simplifica o código cliente (não precisa diferenciar entre simples e composto).
+
+Facilita a implementação de estruturas recursivas.
+
+Promove flexibilidade e extensibilidade.
+
+Segue o princípio Open/Closed (aberto para extensão, fechado para modificação).
+
+### Desvantagens
+
+Pode tornar o sistema mais complexo se usado em cenários simples.
+
+Dificulta impor restrições específicas (ex.: impedir certos tipos de objetos em compostos).
+
+Pode gerar estruturas grandes e difíceis de depurar.
+
