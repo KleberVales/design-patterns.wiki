@@ -151,6 +151,105 @@ Aqui, o cliente não precisa saber qual classe concreta está sendo criada, apen
 
 # Abstract Factory
 
+O Abstract Factory é um padrão de projeto criacional que fornece uma interface para criar famílias de objetos relacionados sem especificar suas classes concretas. Em vez de instanciar diretamente, o cliente usa uma fábrica abstrata que delega a criação para fábricas concretas, garantindo consistência entre os objetos produzidos.
+
+### Características principais
+
+- Cria conjuntos de objetos compatíveis (famílias).
+
+- O cliente não precisa conhecer as classes concretas.
+
+- Promove desacoplamento entre código cliente e implementação.
+
+- Facilita a substituição de famílias inteiras de objetos.
+
+### Exemplo prático (Java)
+
+```java
+
+// Produtos
+interface Botao {
+    void render();
+}
+interface Menu {
+    void render();
+}
+
+// Implementações concretas
+class BotaoWindows implements Botao {
+    public void render() { System.out.println("Renderizando botão estilo Windows"); }
+}
+class MenuWindows implements Menu {
+    public void render() { System.out.println("Renderizando menu estilo Windows"); }
+}
+
+class BotaoMac implements Botao {
+    public void render() { System.out.println("Renderizando botão estilo Mac"); }
+}
+class MenuMac implements Menu {
+    public void render() { System.out.println("Renderizando menu estilo Mac"); }
+}
+
+// Fábrica abstrata
+interface GUIFactory {
+    Botao criarBotao();
+    Menu criarMenu();
+}
+
+// Fábricas concretas
+class WindowsFactory implements GUIFactory {
+    public Botao criarBotao() { return new BotaoWindows(); }
+    public Menu criarMenu() { return new MenuWindows(); }
+}
+
+class MacFactory implements GUIFactory {
+    public Botao criarBotao() { return new BotaoMac(); }
+    public Menu criarMenu() { return new MenuMac(); }
+}
+
+// Uso
+public class Main {
+    public static void main(String[] args) {
+        GUIFactory factory = new WindowsFactory(); // ou MacFactory
+        Botao botao = factory.criarBotao();
+        Menu menu = factory.criarMenu();
+        botao.render();
+        menu.render();
+    }
+}
+
+```
+
+Aqui, o cliente pode trocar toda a família de objetos (Windows ou Mac) sem alterar sua lógica.
+
+### Quando usar
+
+- Quando o sistema precisa ser independente da criação de famílias de objetos.
+
+- Quando objetos devem ser compatíveis entre si (ex.: botões e menus de uma mesma interface gráfica).
+
+- Quando é necessário trocar facilmente entre diferentes implementações.
+
+### Vantagens
+
+- Garante consistência entre objetos relacionados.
+
+- Promove desacoplamento entre cliente e classes concretas.
+
+- Facilita a extensão para novas famílias de produtos.
+
+- Segue o princípio Open/Closed (aberto para extensão, fechado para modificação).
+
+### Desvantagens
+
+- Pode aumentar a complexidade do código (muitas interfaces e classes).
+
+- Em sistemas pequenos, pode ser exagero usar Abstract Factory.
+
+- Requer maior planejamento inicial para definir famílias de objetos.
+
+
+
 
 # Builder
 
