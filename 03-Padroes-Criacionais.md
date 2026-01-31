@@ -248,11 +248,191 @@ Aqui, o cliente pode trocar toda a família de objetos (Windows ou Mac) sem alte
 
 - Requer maior planejamento inicial para definir famílias de objetos.
 
-
-
-
 # Builder
+
+O Builder é um padrão de projeto criacional que separa a construção de um objeto complexo da sua representação final.
+Ele permite criar diferentes representações de um mesmo objeto passo a passo, sem precisar de múltiplos construtores sobrecarregados ou código confuso.
+
+### Características principais
+
+- Foca na construção gradual de objetos.
+
+- Separa a lógica de montagem da lógica de uso.
+
+- Permite criar diferentes versões de um objeto usando o mesmo processo.
+
+- Facilita a leitura e manutenção do código.
+
+### Exemplo prático (Java)
+
+```java
+// Produto complexo
+class Pizza {
+    private String massa;
+    private String molho;
+    private String recheio;
+
+    public void setMassa(String massa) { this.massa = massa; }
+    public void setMolho(String molho) { this.molho = molho; }
+    public void setRecheio(String recheio) { this.recheio = recheio; }
+
+    public void mostrar() {
+        System.out.println("Pizza com " + massa + ", " + molho + " e " + recheio);
+    }
+}
+
+// Builder
+class PizzaBuilder {
+    private Pizza pizza = new Pizza();
+
+    public PizzaBuilder massa(String massa) {
+        pizza.setMassa(massa);
+        return this;
+    }
+
+    public PizzaBuilder molho(String molho) {
+        pizza.setMolho(molho);
+        return this;
+    }
+
+    public PizzaBuilder recheio(String recheio) {
+        pizza.setRecheio(recheio);
+        return this;
+    }
+
+    public Pizza build() {
+        return pizza;
+    }
+}
+
+// Uso
+public class Main {
+    public static void main(String[] args) {
+        Pizza pizza = new PizzaBuilder()
+                        .massa("fina")
+                        .molho("tomate")
+                        .recheio("queijo e presunto")
+                        .build();
+        pizza.mostrar();
+    }
+}
+```
+
+Aqui, o objeto Pizza é construído passo a passo de forma clara e flexível.
+
+### Quando usar
+
+- Quando o objeto tem muitos atributos opcionais.
+
+- Quando há necessidade de criar diferentes versões de um mesmo objeto.
+
+- Quando o processo de construção é complexo e precisa ser separado da lógica de uso.
+
+### Vantagens
+
+- Código mais limpo e legível.
+
+- Evita construtores longos e confusos.
+
+- Facilita a criação de diferentes representações de um objeto.
+
+- Segue o princípio de responsabilidade única (SRP).
+
+### Desvantagens
+
+- Pode adicionar complexidade extra em objetos simples.
+
+- Requer mais classes (produto + builder).
+
+- Em sistemas pequenos, pode ser considerado exagero.
 
 
 # Prototype
+
+O Prototype é um padrão de projeto criacional que permite criar novos objetos a partir da clonagem de uma instância existente.
+Em vez de instanciar diretamente via new, o Prototype utiliza um método de cópia (clone) para gerar objetos semelhantes, reduzindo a complexidade da criação.
+
+### Características principais
+
+- Criação de objetos baseada em cópia de instâncias existentes.
+
+- Útil quando a criação direta é custosa ou complexa.
+
+- Permite criar objetos sem depender de suas classes concretas.
+
+- Facilita a criação de variações de objetos sem precisar de múltiplos construtores.
+
+### Exemplo prático (Java)
+
+```java
+
+// Interface Prototype
+interface Documento extends Cloneable {
+    Documento clone();
+}
+
+// Implementação concreta
+class Relatorio implements Documento {
+    private String conteudo;
+
+    public Relatorio(String conteudo) {
+        this.conteudo = conteudo;
+    }
+
+    @Override
+    public Documento clone() {
+        return new Relatorio(this.conteudo);
+    }
+
+    public void mostrar() {
+        System.out.println("Relatório: " + conteudo);
+    }
+}
+
+// Uso
+public class Main {
+    public static void main(String[] args) {
+        Relatorio original = new Relatorio("Dados financeiros");
+        Relatorio copia = (Relatorio) original.clone();
+
+        original.mostrar(); // Relatório: Dados financeiros
+        copia.mostrar();    // Relatório: Dados financeiros
+    }
+}
+
+```
+
+Aqui, o objeto Relatorio é duplicado sem precisar recriar manualmente todos os atributos.
+
+### Quando usar
+
+- Quando a criação de objetos é cara em termos de recursos (tempo, memória).
+
+- Quando objetos possuem configurações complexas que não devem ser repetidas manualmente.
+
+- Quando é necessário criar múltiplas cópias de objetos semelhantes.
+
+- Quando se deseja desacoplar o código da lógica de instanciamento.
+
+### Vantagens
+
+- Reduz custo de criação de objetos complexos.
+
+- Facilita a duplicação de objetos configurados.
+
+- Promove flexibilidade ao criar novas instâncias.
+
+- Evita dependência direta de classes concretas.
+
+### Desvantagens
+
+- Pode ser difícil implementar clonagem profunda (quando objetos possuem referências internas).
+
+- Requer cuidado para não duplicar estados indesejados.
+
+- Pode adicionar complexidade em sistemas simples.
+
+
+
+
 
