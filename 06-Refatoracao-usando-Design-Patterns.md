@@ -80,6 +80,89 @@ class Sistema {
 
    - Composite → organiza hierarquias complexas em estruturas mais claras.
 
+# Refatorar para:
+
+Quando identificamos code smells como if/else gigante, switch por tipo ou God Class, podemos aplicar Design Patterns para tornar o código mais limpo, flexível e extensível.
+Aqui estão quatro padrões muito úteis nesse contexto:
+
+### Refatorar para Strategy
+
+- Problema resolvido:
+
+   - Condicionais extensas (if/else ou switch) para escolher algoritmos ou comportamentos.
+
+- Solução:
+
+   - Encapsular cada algoritmo em uma classe separada.
+
+   - O cliente escolhe dinamicamente qual estratégia usar.
+
+- Exemplo:
+
+   - Cálculo de frete, imposto ou desconto.
+
+   - Cada regra vira uma estratégia (FreteNormal, FreteExpresso, etc.).
+
+### Refatorar para State
+
+- Problema resolvido:
+
+   - Objetos que mudam de comportamento dependendo de seu estado interno.
+
+   - Muitos if/else verificando estados.
+
+- Solução:
+
+   - Encapsular cada estado em uma classe distinta.
+
+   - O objeto delega o comportamento ao estado atual.
+
+- Exemplo:
+
+   - Caixa eletrônico (EstadoDisponivel, EstadoSemSaldo, EstadoBloqueado).
+
+   - Player de mídia (Play, Pause, Stop).
+
+### Refatorar para Factory (Factory Method ou Abstract Factory)
+
+- Problema resolvido:
+
+   - Criação de objetos com base em condicionais ou switch.
+
+   - Código cliente acoplado a classes concretas.
+
+- Solução:
+
+   - Delegar a criação de objetos para fábricas especializadas.
+
+   - Facilita extensão sem alterar código existente.
+
+- Exemplo:
+
+   - Criar diferentes tipos de documentos (PDF, Word, Excel).
+
+   - Criar diferentes famílias de objetos (GUI para Windows, Mac, Linux).
+
+### Refatorar para Decorator
+
+- Problema resolvido:
+
+   - Classe “inchada” com múltiplas responsabilidades ou variações de comportamento.
+
+   - Explosão de subclasses para cada combinação de funcionalidades.
+
+- Solução:
+
+   - Adicionar responsabilidades dinamicamente, “embrulhando” objetos em decoradores.
+
+   - Evita modificar a classe original.
+
+- Exemplo:
+
+   - Notificação (Email, SMS, Slack) adicionada dinamicamente.
+
+   - Streams de I/O em Java (BufferedReader, DataInputStream).
+
 
 
 
