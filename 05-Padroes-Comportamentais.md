@@ -190,6 +190,27 @@ Se não houver gerenciamento adequado, pode causar problemas de memória (ex.: o
 
 # Template Method
 
+O Template Method é um padrão de projeto comportamental que define o esqueleto de um algoritmo em um método, deixando que subclasses implementem etapas específicas sem alterar a estrutura geral. Em outras palavras, ele estabelece um modelo fixo de execução, mas permite que partes do processo sejam personalizadas.
+
+### Características principais
+
+Define a estrutura de um algoritmo em uma classe abstrata.
+
+Permite que subclasses sobrescrevam etapas específicas.
+
+Garante consistência no fluxo, mas com flexibilidade nos detalhes.
+
+Segue o princípio Hollywood: “Don’t call us, we’ll call you” (o método abstrato chama as implementações concretas).
+
+### Quando usar
+
+Quando algoritmos possuem estrutura fixa, mas algumas etapas variam.
+
+Quando deseja reutilizar código comum e permitir personalização em pontos específicos.
+
+Em sistemas que precisam de consistência no fluxo, mas flexibilidade nos detalhes.
+
+
 ---
 
 
@@ -218,28 +239,7 @@ Quando precisa de filas de comandos ou execução programada.
 Quando quer tratar ações como objetos independentes.
 
 
-# Template Method
-
-O Template Method é um padrão de projeto comportamental que define o esqueleto de um algoritmo em um método, deixando que subclasses implementem etapas específicas sem alterar a estrutura geral. Em outras palavras, ele estabelece um modelo fixo de execução, mas permite que partes do processo sejam personalizadas.
-
-### Características principais
-
-Define a estrutura de um algoritmo em uma classe abstrata.
-
-Permite que subclasses sobrescrevam etapas específicas.
-
-Garante consistência no fluxo, mas com flexibilidade nos detalhes.
-
-Segue o princípio Hollywood: “Don’t call us, we’ll call you” (o método abstrato chama as implementações concretas).
-
-### Quando usar
-
-Quando algoritmos possuem estrutura fixa, mas algumas etapas variam.
-
-Quando deseja reutilizar código comum e permitir personalização em pontos específicos.
-
-Em sistemas que precisam de consistência no fluxo, mas flexibilidade nos detalhes.
-
+---
 
 # State
 
