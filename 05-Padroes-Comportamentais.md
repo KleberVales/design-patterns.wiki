@@ -264,6 +264,30 @@ Quando há muitos condicionais verificando estados.
 
 Em sistemas que possuem máquinas de estados (ex.: semáforos, caixas eletrônicos, jogos).
 
+---
+
+# Chain of Responsibility
+
+---
+
+# Mediator
+
+---
+
+# Memento
+
+---
+
+# Iterator
+
+---
+
+# Interpreter
+
+---
+
+# Visitor
+
 
 
 
