@@ -184,6 +184,8 @@ Aqui, o objeto NotificadorEmail é decorado com SMS e Slack, adicionando funcion
 
 - Exige disciplina para manter o código legível.
 
+---
+
 # Facade
 
 O Facade é um padrão de projeto estrutural que fornece uma interface simplificada e unificada para um conjunto de classes ou subsistemas complexos. Em vez de o cliente interagir diretamente com múltiplas classes e métodos, ele acessa tudo por meio de uma fachada que centraliza e organiza as chamadas.
