@@ -361,3 +361,10 @@ Dificulta impor restrições específicas (ex.: impedir certos tipos de objetos 
 
 Pode gerar estruturas grandes e difíceis de depurar.
 
+---
+
+# Proxy
+
+
+
+
