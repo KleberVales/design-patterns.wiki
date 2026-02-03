@@ -78,6 +78,12 @@ Aqui, o cliente usa a interface Player, mas o Adapter traduz para o método play
 
 - Pode mascarar problemas de design, em vez de resolvê-los.
 
+---
+
+# Bridge
+
+---
+
 # Decorator
 
 O Decorator é um padrão de projeto estrutural que permite adicionar responsabilidades ou funcionalidades a objetos dinamicamente, sem alterar sua classe original. Ele envolve “embrulhar” um objeto dentro de outro que adiciona novos comportamentos, mantendo a mesma interface.
@@ -259,6 +265,12 @@ Pode esconder funcionalidades importantes se a fachada for muito restritiva.
 Adiciona uma camada extra que pode ser desnecessária em sistemas pequenos.
 
 Se mal projetado, pode virar um ponto único de falha.
+
+---
+
+# Flyweight
+
+---
 
 
 # Composite
