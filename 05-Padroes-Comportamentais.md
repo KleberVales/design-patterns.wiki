@@ -186,6 +186,12 @@ Notificações em cascata podem ser difíceis de depurar.
 
 Se não houver gerenciamento adequado, pode causar problemas de memória (ex.: observadores não removidos).
 
+---
+
+# Template Method
+
+---
+
 
 # Command
 
