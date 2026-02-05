@@ -239,7 +239,7 @@ Se não houver gerenciamento adequado, pode causar problemas de memória (ex.: o
 
 ---
 
-# Memento
+# Mediator
 
 ---
 
@@ -275,11 +275,15 @@ Quando quer tratar ações como objetos independentes.
 
 ---
 
-# Mediator
+
 
 ---
 
 # Iterator
+
+---
+
+# Memento
 
 ---
 
