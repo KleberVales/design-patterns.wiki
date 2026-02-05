@@ -239,6 +239,9 @@ Se não houver gerenciamento adequado, pode causar problemas de memória (ex.: o
 
 ---
 
+# Memento
+
+---
 
 # Command
 
@@ -273,10 +276,6 @@ Quando quer tratar ações como objetos independentes.
 ---
 
 # Mediator
-
----
-
-# Memento
 
 ---
 
