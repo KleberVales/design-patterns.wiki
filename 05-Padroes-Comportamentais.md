@@ -88,6 +88,57 @@ Requer que o cliente conheça as estratégias disponíveis.
 
 Em casos simples, pode ser considerado complexidade desnecessária.
 
+---
+
+# Template Method
+
+O Template Method é um padrão de projeto comportamental que define o esqueleto de um algoritmo em um método, deixando que subclasses implementem etapas específicas sem alterar a estrutura geral. Em outras palavras, ele estabelece um modelo fixo de execução, mas permite que partes do processo sejam personalizadas.
+
+### Características principais
+
+Define a estrutura de um algoritmo em uma classe abstrata.
+
+Permite que subclasses sobrescrevam etapas específicas.
+
+Garante consistência no fluxo, mas com flexibilidade nos detalhes.
+
+Segue o princípio Hollywood: “Don’t call us, we’ll call you” (o método abstrato chama as implementações concretas).
+
+### Quando usar
+
+Quando algoritmos possuem estrutura fixa, mas algumas etapas variam.
+
+Quando deseja reutilizar código comum e permitir personalização em pontos específicos.
+
+Em sistemas que precisam de consistência no fluxo, mas flexibilidade nos detalhes.
+
+---
+
+# State
+
+O State é um padrão de projeto comportamental que permite que um objeto altere seu comportamento quando seu estado interno muda.
+Em vez de usar condicionais (if/else ou switch) para verificar o estado, o padrão encapsula cada estado em uma classe separada, tornando o código mais organizado e flexível.
+
+### Características principais
+
+Encapsula estados em classes distintas.
+
+O objeto principal delega o comportamento para o estado atual.
+
+Facilita a mudança dinâmica de comportamento.
+
+Elimina condicionais complexas baseadas em estado.
+
+### Quando usar
+
+Quando um objeto precisa mudar de comportamento dependendo de seu estado interno.
+
+Quando há muitos condicionais verificando estados.
+
+Em sistemas que possuem máquinas de estados (ex.: semáforos, caixas eletrônicos, jogos).
+
+---
+
 
 # Observer
 
@@ -188,31 +239,6 @@ Se não houver gerenciamento adequado, pode causar problemas de memória (ex.: o
 
 ---
 
-# Template Method
-
-O Template Method é um padrão de projeto comportamental que define o esqueleto de um algoritmo em um método, deixando que subclasses implementem etapas específicas sem alterar a estrutura geral. Em outras palavras, ele estabelece um modelo fixo de execução, mas permite que partes do processo sejam personalizadas.
-
-### Características principais
-
-Define a estrutura de um algoritmo em uma classe abstrata.
-
-Permite que subclasses sobrescrevam etapas específicas.
-
-Garante consistência no fluxo, mas com flexibilidade nos detalhes.
-
-Segue o princípio Hollywood: “Don’t call us, we’ll call you” (o método abstrato chama as implementações concretas).
-
-### Quando usar
-
-Quando algoritmos possuem estrutura fixa, mas algumas etapas variam.
-
-Quando deseja reutilizar código comum e permitir personalização em pontos específicos.
-
-Em sistemas que precisam de consistência no fluxo, mas flexibilidade nos detalhes.
-
-
----
-
 
 # Command
 
@@ -241,30 +267,6 @@ Quando quer tratar ações como objetos independentes.
 
 ---
 
-# State
-
-O State é um padrão de projeto comportamental que permite que um objeto altere seu comportamento quando seu estado interno muda.
-Em vez de usar condicionais (if/else ou switch) para verificar o estado, o padrão encapsula cada estado em uma classe separada, tornando o código mais organizado e flexível.
-
-### Características principais
-
-Encapsula estados em classes distintas.
-
-O objeto principal delega o comportamento para o estado atual.
-
-Facilita a mudança dinâmica de comportamento.
-
-Elimina condicionais complexas baseadas em estado.
-
-### Quando usar
-
-Quando um objeto precisa mudar de comportamento dependendo de seu estado interno.
-
-Quando há muitos condicionais verificando estados.
-
-Em sistemas que possuem máquinas de estados (ex.: semáforos, caixas eletrônicos, jogos).
-
----
 
 # Chain of Responsibility
 
