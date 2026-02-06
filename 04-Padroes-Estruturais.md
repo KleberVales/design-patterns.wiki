@@ -280,85 +280,26 @@ Aqui, o objeto NotificadorEmail é decorado com SMS e Slack, adicionando funcion
 
 # Facade
 
-O Facade é um padrão de projeto estrutural que fornece uma interface simplificada e unificada para um conjunto de classes ou subsistemas complexos. Em vez de o cliente interagir diretamente com múltiplas classes e métodos, ele acessa tudo por meio de uma fachada que centraliza e organiza as chamadas.
+O Facade tem como objetivo fornecer uma interface simplificada para um conjunto complexo de classes, bibliotecas ou subsistemas. Em vez de o cliente lidar diretamente com diversos componentes internos, ele acessa tudo por meio de uma única "fachada" que centraliza e organiza as chamadas.
 
+### Ideia central
 
-### Características principais
+- Criar uma camada de abstração que esconde a complexidade de um sistema.
 
-- Cria uma camada de abstração sobre sistemas complexos.
+- O cliente interage apenas com a fachada, sem precisar conhecer os detalhes internos.
 
-- Simplifica o uso de bibliotecas ou subsistemas.
+- Facilita o uso de sistemas grandes e complexos.
 
-- Reduz o acoplamento entre cliente e componentes internos.
+### Exemplo prático
 
-- Não impede o acesso direto às classes internas, apenas oferece uma alternativa mais simples.
+Imagine um sistema de home theater:
 
-### Exemplo prático (Java)
-```java
-// Subsistema complexo
-class SistemaPagamento {
-    void processarPagamento() { System.out.println("Processando pagamento..."); }
-}
+- Subsistemas: DVD player, projetor, sistema de som, luzes.
 
-class SistemaEstoque {
-    void atualizarEstoque() { System.out.println("Atualizando estoque..."); }
-}
+- Sem fachada: o usuário teria que ligar cada dispositivo manualmente, ajustar configurações, sincronizar tudo.
 
-class SistemaEntrega {
-    void agendarEntrega() { System.out.println("Agendando entrega..."); }
-}
+- Com fachada: uma classe HomeTheaterFacade oferece métodos como assistirFilme(), que internamente liga todos os dispositivos na ordem correta.
 
-// Facade
-class LojaFacade {
-    private SistemaPagamento pagamento = new SistemaPagamento();
-    private SistemaEstoque estoque = new SistemaEstoque();
-    private SistemaEntrega entrega = new SistemaEntrega();
-
-    public void comprarProduto() {
-        pagamento.processarPagamento();
-        estoque.atualizarEstoque();
-        entrega.agendarEntrega();
-        System.out.println("Compra realizada com sucesso!");
-    }
-}
-
-// Uso
-public class Main {
-    public static void main(String[] args) {
-        LojaFacade loja = new LojaFacade();
-        loja.comprarProduto();
-    }
-}
-```
-Aqui, o cliente interage apenas com LojaFacade, sem precisar conhecer os detalhes dos sistemas internos.
-
-### Quando usar
-
-Quando o sistema possui muitos subsistemas complexos.
-
-Quando você deseja fornecer uma API simplificada para o cliente.
-
-Quando quer reduzir o acoplamento entre cliente e classes internas.
-
-Em integrações com bibliotecas externas que possuem muitas classes e métodos.
-
-### Vantagens
-
-Simplifica o uso de sistemas complexos.
-
-Reduz dependências diretas entre cliente e subsistemas.
-
-Promove organização e clareza no código.
-
-Facilita manutenção e evolução do sistema.
-
-### Desvantagens
-
-Pode esconder funcionalidades importantes se a fachada for muito restritiva.
-
-Adiciona uma camada extra que pode ser desnecessária em sistemas pequenos.
-
-Se mal projetado, pode virar um ponto único de falha.
 
 ---
 
