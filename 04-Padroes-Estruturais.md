@@ -387,3 +387,30 @@ Imagine um sistema que exibe imagens:
 ---
 
 # Flyweight
+
+O Flyweight tem como objetivo minimizar o uso de memória ao compartilhar o máximo possível de dados entre objetos semelhantes. Em vez de criar várias instâncias idênticas, o padrão permite reutilizar objetos comuns, mantendo apenas informações específicas de cada caso separadas.
+
+### Ideia central
+
+- Separar o estado de um objeto em duas partes:
+
+    - Estado Intrínseco: informações que podem ser compartilhadas (imutáveis e comuns a vários objetos).
+
+    - Estado Extrínseco: informações únicas que variam de acordo com o contexto e não podem ser compartilhadas.
+
+- Criar um pool de objetos compartilhados (flyweights) e reutilizá-los sempre que possível.
+
+### Exemplo prático
+
+Imagine um editor de texto que precisa renderizar milhares de caracteres na tela:
+
+- O estado intrínseco é a forma da letra (ex.: fonte Arial, tamanho 12).
+
+- O estado extrínseco é a posição do caractere no documento (linha e coluna).
+
+- Em vez de criar um objeto para cada caractere, o sistema cria apenas um objeto por letra/fonte/tamanho e reutiliza, economizando memória.
+
+Outro exemplo: em um jogo com milhares de árvores, o estado intrínseco pode ser o tipo da árvore (textura, cor, formato), enquanto o estado extrínseco é a posição no mapa.
+
+
+
