@@ -364,6 +364,26 @@ Se mal projetado, pode virar um ponto único de falha.
 
 # Proxy
 
+O Proxy tem como objetivo fornecer um substituto ou representante para outro objeto, controlando o acesso a ele. Em vez de o cliente interagir diretamente com o objeto real, ele fala com o proxy, que decide como e quando encaminhar a solicitação.
+
+### Ideia central
+
+- O proxy atua como uma camada intermediária entre o cliente e o objeto real.
+
+- Pode adicionar funcionalidades extras, como controle de acesso, cache, logging ou inicialização preguiçosa (lazy loading).
+
+- O cliente não percebe diferença, pois o proxy expõe a mesma interface do objeto real.
+
+### Exemplo prático
+
+Imagine um sistema que exibe imagens:
+
+- O RealSubject é a imagem de alta resolução.
+
+- O Proxy carrega apenas uma miniatura ou mensagem de "carregando" até que a imagem completa seja necessária.
+
+- O cliente interage com o proxy como se fosse a própria imagem, sem saber da diferença.
+
 ---
 
 # Flyweight
